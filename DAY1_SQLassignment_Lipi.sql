@@ -11,7 +11,7 @@ WHERE contype = 'p'
   AND array_length(conkey, 1) > 1
 ORDER BY table_name;
   
---Q2
+--Q2 PROBLEM
 -- Q2
 SELECT
     conrelid::regclass AS table_name,
