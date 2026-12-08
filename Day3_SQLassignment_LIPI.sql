@@ -1,5 +1,5 @@
 --## Part A — CTEs
---Q1
+--Q1 SQL PROBLEM
 WITH customer_revenue AS (
     SELECT
         o.customer_id,
@@ -29,7 +29,7 @@ CROSS JOIN average_revenue ar
 WHERE cr.total_revenue > ar.avg_customer_revenue
 ORDER BY cr.total_revenue DESC;
 
---Q2
+--Q2 PROBLEM
 WITH RECURSIVE employee_hierarchy AS (
 
     -- Anchor query: Find Andrew Fuller's direct reports
